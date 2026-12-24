@@ -1,0 +1,1 @@
+window.addEventListener('message',e=>{if(!current||e.source!==$('frame').contentWindow)return;if(e.data?.kind==='immerse'){rail(false);$('reader').classList.add('immersed')}if(e.data?.kind==='leave')$('reader').classList.remove('immersed')});
