@@ -1,1 +1,1 @@
-const marketCuts=[[[2.24,2.87],[2.87,2.95],[2.95,3.66]],[[8.42,8.8],[8.8,9.06],[9.06,9.48],[9.75,9.84],[9.84,10.75]]];
+const marketCuts=[[[2.24,2.87],[2.87,2.95],[2.95,3.66]],[[8.42,8.8],[8.8,9.06],[9.06,9.48],[9.75,9.84],[9.84,10.75]],[[16,16.33],[16.33,16.57],[16.57,17.02]]];function read(book,page=0){const html=typeof market==='string'?market:'';const w=window.open('','_blank');if(w){w.document.write(html);w.document.close()}}

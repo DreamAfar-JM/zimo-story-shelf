@@ -1,1 +1,1 @@
-function unpack(raw){const {format,title,pages,audio}=JSON.parse(raw);if(format!=='bear/1'||!Array.isArray(pages)||!pages.length)throw Error('绘本格式不正确');return market}
+function unpack(raw){const d=JSON.parse(raw);if(d.format!=='bear/1'||!Array.isArray(d.pages)||!d.pages.length)throw Error('绘本格式不正确');return market}

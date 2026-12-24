@@ -1,1 +1,1 @@
-function areasFor(b,p,n){const list=b?.hotspots?.[n]??p.areas;if(Array.isArray(list))return list.filter(x=>x?.z?.length===4&&typeof x.word==='string');const z=b?.id==='market'?inventory.zones[n]:p.zone,word=p.hotspot?.word||p.narration.match(/[a-z]+/gi)?.pop();return z&&word?[{z,word}]:[]}
+function areasFor(b,p,n){const list=b?.hotspots?.[n]??p?.areas;if(Array.isArray(list))return list.filter(x=>x?.z?.length===4&&typeof x.word==='string');return []}
